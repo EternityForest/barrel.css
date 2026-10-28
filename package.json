@@ -6,8 +6,7 @@
   "module": "dist/barrel.min.css",
   "style": "dist/barrel.min.css",
   "files": [
-    "dist/",
-    "themes/"
+    "dist/"
   ],
   "scripts": {
     "build": "node build.js",
